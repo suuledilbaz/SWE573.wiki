@@ -1,4 +1,4 @@
-## Small Commits Are Better Than Huge Commits
+# Small Commits Are Better Than Huge Commits
 
 Instead of doing this:
 "Updated everything"
@@ -10,7 +10,7 @@ Add NLP clustering
 Add Excel output
 Fix pagination
 
-# Because smaller commits are easier to:
+## Because smaller commits are easier to:
 - Review
 - Understand
 - Revert
