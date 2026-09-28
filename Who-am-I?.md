@@ -1,4 +1,0 @@
-I was born in Şişli, Istanbul, in the winter of 1992, on a snowy night. I spent my childhood in different neighborhoods of Istanbul and later graduated from Boğaziçi University, Department of Tourism Administration, in 2016.
-My career has taken me through several different industries, including hospitality, health tourism, and cocktail bars. Later, I moved to Northern Ireland for a job opportunity in Cisco technical support, where I lived for six years.
-Currently, I work as a Knowledge and ITIL Manager in a software company, focusing on knowledge management, service improvement, and ITIL-related processes.
-Outside of work, I enjoy spending time outdoors. Camping, hiking, and riding my motorbike are some of my favorite ways to spend good time.
